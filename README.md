@@ -4,7 +4,9 @@ Here, you’ll find:
 
 [Flare](https://flare-sandy.vercel.app)
 
-An interactive building pre-plan for fire crews on the way to a call. Parallel agents read architectural floor plans ahead of time, flag ambiguities for review, and let crews test routes, choke points, and blocked entrances in seconds at dispatch.
+An agentic harness that renders interactive 3D floor plans for dispatched firefighters. Parallel agents read architectural plans so teams can map routes, identify choke points, and plan around blocked entrances while en route.
+
+Built at the Cerebral Valley / Google DeepMind Gemini 4 Hackathon.
 
 [Echo](https://echo-red-eight.vercel.app/)
 

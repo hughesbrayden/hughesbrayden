@@ -2,6 +2,10 @@ Hey there. I’m building at the intersection of consumer tech and AI, focused o
 
 Here, you’ll find:
 
+[Flare](https://flare-sandy.vercel.app)
+
+An interactive building pre-plan for fire crews on the way to a call. Parallel agents read architectural floor plans ahead of time, flag ambiguities for review, and let crews test routes, choke points, and blocked entrances in seconds at dispatch.
+
 [Echo](https://echo-red-eight.vercel.app/)
 
 An agentic navigation system for video glasses. As you walk, Echo shares updates about your environment so you can move safely and confidently. Twice a second, a decision model judges when and how to alert you, for less than a dollar per hour of navigation.
